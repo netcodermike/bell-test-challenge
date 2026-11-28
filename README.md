@@ -1,0 +1,19 @@
+# Bell Test Challenge
+
+Tune Alice and Bob’s measurement angles and simulate the CHSH game with entangled qubits. Compare the observed win rates with the classical 75% ceiling.
+
+[Play on SurfingCoder](https://surfingcoder.com/apps/bell-test-challenge/).
+
+![Alice and Bob’s analyzers use the optimal CHSH angles and compare a thousand simulated entangled and classical trials.](preview.webp)
+
+## Model
+
+The simulated pairs start in the Bell state Φ⁺. For real-plane analyzer angles A and B, the probability of equal outcomes is cos²(A − B). The CHSH game uses uniformly random questions, and the classical benchmark always answers with equal bits.
+
+## Run locally
+
+Serve this directory with `python -m http.server 8000` and open `http://localhost:8000/`. The app uses HTML, CSS, JavaScript modules, and SVG and runs offline once served locally.
+
+## Reference
+
+[IBM Quantum Learning on the CHSH game](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/chsh-game)
