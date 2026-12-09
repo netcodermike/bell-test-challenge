@@ -8,7 +8,9 @@ Tune Alice and Bob’s measurement angles and simulate the CHSH game with entang
 
 ## Model
 
-The simulated pairs start in the Bell state Φ⁺. For real-plane analyzer angles A and B, the probability of equal outcomes is cos²(A − B). The CHSH game uses uniformly random questions, and the classical benchmark always answers with equal bits.
+The simulated pairs start in the Bell state Φ⁺. For real-plane analyzer angles A and B, the probability of equal outcomes is cos²(A − B). The CHSH game uses uniformly random questions, and the classical benchmark always answers with equal bits. The observed CHSH score is computed from the four question-pair correlations as soon as all four have samples. Each setting contributes equally even when their sampled counts differ.
+
+Run the model regression checks with `node --test check.mjs`.
 
 ## Run locally
 
